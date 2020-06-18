@@ -1,0 +1,1 @@
+`/boot/os_config.json`
